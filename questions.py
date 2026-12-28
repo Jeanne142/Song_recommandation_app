@@ -1,5 +1,6 @@
 questions: List[Dict[str, Any]]  = [
     {
+        "colonne" : "year",
         "question" : "Quelle période musicale préfères-tu ? :",
         "réponses": [
                 {"réponse": "1970s", "min": 1970, "max": 1979},
@@ -10,7 +11,8 @@ questions: List[Dict[str, Any]]  = [
                 {"réponse": "2020s", "min": 2020, "max": 2029},
             ],
     },
-        {
+    {
+        "colonne" : "tag",
         "question" : "Quel genre musical écoutes-tu ? :",
         "réponses" : [
             {"réponse" : "Rock", "valeur": "rock"},
@@ -20,7 +22,8 @@ questions: List[Dict[str, Any]]  = [
             {"réponse" : "Rap", "valeur": "rap"},
         ]
     },
-        {
+    {
+        "colonne" : "duration_ms",
         "question" : "Quelle durée approximative de morceau te plait le plus ? :",
         "réponses": [
                 {"réponse": "2m 30s", "min": 0, "max": 180_000},          
@@ -32,15 +35,17 @@ questions: List[Dict[str, Any]]  = [
                 {"réponse": "5m 30s", "min": 330_000, "max": 360_000},    
                 {"réponse": "6m ou plus", "min": 360_000, "max": 1_000_000}, 
     ],
-},
-            {
+    },
+    {
+        "colonne" : "explicit",
         "question" : "Es-tu choqué par un langage vulgaire ? :",
         "réponses" : [
             {"réponse" : "oui", "valeur": False},
             {"réponse" : "non", "valeur": True},
         ]
     },
-            {
+    {
+        "colonne" : "danceability",
         "question" : "Cherches tu une musique sur laquelle danser ? :",
         "réponses" : [
             {"réponse" : "oui", "min":0.65, "max":1},
@@ -49,7 +54,8 @@ questions: List[Dict[str, Any]]  = [
         ]
     },
     {
-            "question" : "Cherches tu une musique énergique ? :",
+        "colonne" : "energy",
+        "question" : "Cherches tu une musique énergique ? :",
         "réponses" : [
             {"réponse" : "oui", "min":0.70, "max":1},
             {"réponse" : "non", "min":0, "max":0.45},
@@ -57,38 +63,44 @@ questions: List[Dict[str, Any]]  = [
         ]
     },
     {
-                "question" : "Cherches tu une musique avec une ambiance joyeuse ? :",
+        "colonne" : "valence",
+        "question" : "Cherches tu une musique avec une ambiance joyeuse ? :",
         "réponses" : [
             {"réponse" : "oui", "min": 0.65, "max": 1.0},
             {"réponse" : "non", "min": 0.0, "max": 0.35},
             {"réponse" : "pas particulièrement", "min": 0.35, "max": 0.65},
         ]
     },
-    {"question": "Plutôt acoustique ou production électronique ?",
+    {
+        "colonne" : "acousticness",
+        "question": "Plutôt acoustique ou production électronique ?",
         "réponses": [
             {"réponse": "Surtout électronique", "min": 0.0, "max": 0.25},
             {"réponse": "Mixte", "min": 0.25, "max": 0.60},
             {"réponse": "Très acoustique", "min": 0.60, "max": 1.0},
         ],
     },
-        {
-                "question" : "Tu préfères une musique avec beaucoup de chant ou plus d'instrumental ? :",
+    {
+        "colonne" : "instrumentalness",
+        "question" : "Tu préfères une musique avec beaucoup de chant ou plus d'instrumental ? :",
         "réponses" : [
             {"réponse" : "plus de chant", "min": 0.0, "max": 0.15},
             {"réponse" : "plus d'instrumental", "min": 0.50, "max": 1.0},
             {"réponse" : "Un mélange des deux", "min": 0.15, "max": 0.50},
         ]
     },
-            {
-                "question" : "Tu préfères les musiques chantées ou parlées ? :",
+    {
+        "colonne" : "speechiness", 
+        "question" : "Tu préfères les musiques chantées ou parlées ? :",
         "réponses" : [
             {"réponse" : "chantées", "min": 0.0, "max": 0.20},
             {"réponse" : "parlées", "min": 0.20, "max": 0.40},
             {"réponse" : "Un mélange des deux", "min": 0.40, "max": 1.0},
         ]
     },
-            {
-                "question" : "Quel rythme préfères-tu ? :",
+    {
+        "colonne" : "tempo",
+        "question" : "Quel rythme préfères-tu ? :",
         "réponses" : [
             {"réponse" : "rapide", "min": 125.0, "max": 300.0},
             {"réponse" : "lent", "min": 0.0, "max": 90.0},
