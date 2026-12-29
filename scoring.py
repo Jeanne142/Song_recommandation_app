@@ -1,37 +1,13 @@
 import pandas as pd
 
-def filtrer_musique(df, reponses, min_musique):
+def classer_musique(df, reponses, min_score):
     df_copie = df.copy()
-    log = []
+    log_classe = []
+    df_copie["score"] = 0
 
     for q_id, choix in reponses.items():
         if choix.get("ignorer"):
-            log.append({"question" : q_id, "restantes" : len(df_copie) })
-            continue
-
-        col = choix.get("colonne")
-
-        if "valeur" in choix:
-            if choix["valeur"] is None:
-                continue
-            select = df_copie[col] == choix["valeur"]
-        else:
-            select = (df_copie[col] >= choix["min"]) & (df_copie[col]<= choix["max"])
-        
-        nouv_df = df_copie[select]
-
-        if len(nouv_df) > min_musique:
-            df_copie = nouv_df
-
-    return df_copie, log
-
-def classer_musique(df, reponses, min_score):
-    df_copie = df.copy()
-    log = []
-    df_copie["score"] = 0
-
-    for choix in reponses.values():
-        if choix.get("ignorer"):
+            log_classe.append({"question" : q_id, "restantes" : len(df_copie) })
             continue
 
         col = choix.get("colonne")
@@ -40,14 +16,15 @@ def classer_musique(df, reponses, min_score):
             if choix["valeur"] is None:
                 continue
             oui = df_copie[col] == choix["valeur"]
+        elif "min" in choix and "max" in choix:
+            oui = (df_copie[col] >= choix["min"]) & (df_copie[col] <= choix["max"])
         else:
-            oui = (df_copie[col] >= choix["min"]) & (df_copie[col]<= choix["max"])
-
+            continue
         df_copie["score"] += oui.astype(int)
+        log_classe.append({"question": q_id, "matches": int(oui.sum())})
 
-        nouv_df = df_copie[oui]
+        filtres_score = df_copie[df_copie["score"] >= min_score]
+        if len(filtres_score) >= 10:
+            df_copie = filtres_score
 
-        if oui.sum() > min_score:
-            df_copie = df_copie[oui].copy()
-
-    return df_copie.sort_values("score", ascending=False), log
+    return df_copie.sort_values("score", ascending=False), log_classe
