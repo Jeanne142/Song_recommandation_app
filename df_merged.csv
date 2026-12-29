@@ -1,0 +1,140 @@
+title,tag,artist,year,features,artists,album_name,duration_ms,explicit,danceability,energy,speechiness,acousticness,instrumentalness,valence,tempo
+Your Song,rock,Elton John,1970,{},Elton John,Elton John,241786.0,False,0.554,0.315,0.0298,0.828,5.53e-06,0.325,128.157
+Smoke on the Water,rock,Deep Purple,1972,{},Deep Purple,Deepest Purple: The Very Best of Deep Purple,337613.0,False,0.616,0.612,0.0275,0.169,0.434,0.897,114.558
+Lean on Me,rb,Bill Withers,1972,{},Bill Withers,Still Bill,258834.0,False,0.619,0.22,0.0672,0.782,1.19e-05,0.426,75.143
+Dream On,rock,Aerosmith,1973,{},Aerosmith,Aerosmith,266960.0,False,0.307,0.433,0.029,0.388,9.08e-05,0.224,160.9
+Free Bird,rock,Lynyrd Skynyrd,1973,{},Lynyrd Skynyrd,Pronounced' Leh-'Nerd 'Skin-'Nerd,547106.0,False,0.249,0.834,0.0577,0.0738,9.48e-05,0.338,118.223
+Piano Man,rock,Billy Joel,1973,{},Billy Joel,Piano Man (Legacy Edition),339000.0,False,0.331,0.55,0.0272,0.605,3.96e-06,0.429,177.734
+Jolene,country,Dolly Parton,1973,{},Dolly Parton,Jolene,161533.0,False,0.674,0.537,0.0363,0.566,0.0,0.809,110.578
+Money,rock,Pink Floyd,1973,{},Pink Floyd,The Dark Side of the Moon,382834.0,False,0.468,0.536,0.144,0.024,0.00199,0.785,126.256
+The Joker,rock,Steve Miller Band,1973,{},Steve Miller Band,The Joker,264503.0,False,0.596,0.448,0.0396,0.365,5.3e-06,0.796,83.293
+Sweet Home Alabama,rock,Lynyrd Skynyrd,1974,{},Lynyrd Skynyrd,Second Helping (Expanded Edition),283800.0,True,0.596,0.605,0.0255,0.181,0.000331,0.886,97.798
+Kung Fu Fighting,rb,Carl Douglas,1974,{},Carl Douglas,Kung Fu Fighter,197935.0,False,0.621,0.764,0.0578,0.146,4.97e-05,0.745,102.288
+Waterloo,pop,ABBA,1974,{},ABBA,Waterloo,168960.0,False,0.445,0.949,0.0471,0.395,8.18e-06,0.653,147.604
+Rock Your Baby,rb,George McCrae,1974,{},George McCrae,The Singles 1974 - 76,200053.0,False,0.594,0.906,0.0594,0.169,0.00122,0.892,104.411
+Bohemian Rhapsody,rock,Queen,1975,{},Queen,Bohemian Rhapsody (The Original Soundtrack),354947.0,False,0.39,0.397,0.0513,0.287,0.0,0.246,144.031
+Wish You Were Here,rock,Pink Floyd,1975,{},Pink Floyd,Wish You Were Here,334743.0,False,0.481,0.262,0.0414,0.735,0.0114,0.375,122.861
+Mamma Mia,rock,ABBA,1975,{},ABBA,Abba,213266.0,False,0.749,0.748,0.0323,0.295,0.000443,0.827,137.547
+Dancing Queen,rock,ABBA,1976,{},ABBA,Arrival,230400.0,False,0.543,0.87,0.0428,0.358,0.000939,0.754,100.804
+More Than a Feeling,rock,Boston,1976,{},Boston,Boston,285133.0,False,0.377,0.681,0.0298,0.00088,0.0023,0.285,108.789
+Fernando,rock,ABBA,1976,{},ABBA,Arrival,252960.0,False,0.354,0.535,0.0303,0.627,2.9e-06,0.434,110.821
+I Feel Love,pop,Donna Summer,1977,{},Donna Summer,I Remember Yesterday,355173.0,False,0.674,0.711,0.0423,0.031,0.691,0.961,126.696
+September,rb,"Earth, Wind & Fire",1978,"{""Earth / Wind & Fire""}","Earth, Wind & Fire","The Best Of Earth, Wind & Fire Vol. 1",215093.0,False,0.697,0.832,0.0298,0.168,0.00131,0.979,125.926
+I Will Survive,rb,Gloria Gaynor,1978,{},Gloria Gaynor,Love Tracks,296106.0,False,0.77,0.775,0.0495,0.0227,0.00262,0.802,116.935
+Rasputin,rock,Boney M.,1978,{},Boney M.,Daddy Cool,220666.0,False,0.69,0.752,0.0455,0.463,0.00102,0.97,126.005
+Wuthering Heights,pop,Kate Bush,1978,{},Kate Bush,The Kick Inside,269066.0,False,0.481,0.392,0.0312,0.366,0.0452,0.52,124.572
+Highway to Hell,rock,AC/DC,1979,{},AC/DC,Highway to Hell,208400.0,False,0.574,0.913,0.133,0.061,0.00158,0.423,115.728
+Hot Stuff,rock,Donna Summer,1979,{},Donna Summer,Bad Girls,314760.0,False,0.823,0.743,0.0316,0.00559,0.0306,0.966,120.471
+Crazy Train,rock,Ozzy Osbourne,1980,{},Ozzy Osbourne,Blizzard Of Ozz (40th Anniversary Expanded Edition),293183.0,False,0.454,0.913,0.107,0.408,0.000271,0.521,137.688
+Call Me,rock,Blondie,1980,{},Blondie,Atomic/Atomix,212600.0,False,0.56,0.825,0.0347,0.000785,0.00246,0.74,142.669
+Love Will Tear Us Apart,rock,Joy Division,1980,{},Joy Division,The Best Of,206866.0,False,0.443,0.956,0.0511,5.24e-05,0.825,0.909,146.754
+Upside Down,rb,Diana Ross,1980,{},Diana Ross,Diana,245600.0,False,0.873,0.855,0.0615,0.179,0.0285,0.884,107.868
+Super Freak,rb,Rick James,1981,{},Rick James,Street Songs (Deluxe Edition),205466.0,False,0.838,0.794,0.0531,0.22,0.0,0.962,132.446
+Tom Sawyer,rock,Rush,1981,{},Rush,Moving Pictures (2011 Remaster),276880.0,False,0.536,0.901,0.0374,0.00145,0.0186,0.666,87.559
+Eye of the Tiger,rock,Survivor,1982,{},Survivor,Rocky IV,245640.0,False,0.817,0.599,0.0328,0.132,0.000311,0.548,108.873
+Come On Eileen,rock,Dexys Midnight Runners,1982,{},Dexys Midnight Runners,Too Rye Ay,287306.0,False,0.45,0.656,0.0472,0.664,3.02e-06,0.782,106.61
+Every Breath You Take,rock,The Police,1983,{},The Police,Synchronicity (Remastered 2003),253920.0,False,0.82,0.452,0.0348,0.543,0.00294,0.74,117.401
+Total Eclipse of the Heart,rock,Bonnie Tyler,1983,{},Bonnie Tyler,The Very Best of Bonnie Tyler,267360.0,False,0.431,0.723,0.0568,0.145,0.0,0.19,130.141
+Girls Just Want to Have Fun,pop,Cyndi Lauper,1983,{},Cyndi Lauper,She's So Unusual,238266.0,False,0.71,0.799,0.0328,0.22,0.000602,0.725,120.372
+99 Luftballons,pop,Nena,1983,{},Nena,Nena,231466.0,False,0.636,0.467,0.0421,0.0915,1.7e-06,0.58,96.639
+Karma Chameleon,pop,Culture Club,1983,{},Culture Club,Colour By Numbers,252760.0,False,0.661,0.552,0.0337,0.214,0.0,0.928,92.056
+Last Christmas,pop,Wham!,1984,{},Wham!,LAST CHRISTMAS,262960.0,False,0.735,0.478,0.0293,0.189,2.48e-06,0.947,107.682
+Smooth Operator,rb,Sade,1984,{},Sade,Diamond Life,298893.0,False,0.794,0.559,0.0319,0.367,0.0107,0.963,119.81
+Wake Me Up Before You Go-Go,pop,Wham!,1984,{},Wham!,Make It Big,231333.0,False,0.62,0.573,0.0423,0.271,0.0,0.897,81.548
+Born in the U.S.A.,rock,Bruce Springsteen,1984,{},Bruce Springsteen,Born In The U.S.A.,278680.0,False,0.398,0.952,0.061,0.000373,7.75e-05,0.584,122.093
+Take On Me,pop,a-ha,1984,{​a-ha},a-ha,50 Retro Songs To Hear While You're Still Alive,226546.0,False,0.483,0.946,0.0502,0.00876,0.00765,0.825,169.051
+West End Girls,pop,Pet Shop Boys,1985,{},Pet Shop Boys,Discography - Complete Singles Collection,241986.0,False,0.627,0.905,0.037,0.0331,0.0199,0.644,113.247
+The Final Countdown,rock,Europe,1986,{},Europe,The Final Countdown (Expanded Edition),310333.0,False,0.529,0.843,0.0616,0.0628,0.000827,0.188,117.662
+Walk Like an Egyptian,pop,The Bangles,1986,{},The Bangles,The Essential Bangles,204706.0,False,0.724,0.891,0.0995,0.00344,4.72e-05,0.818,103.022
+True Colors,pop,Cyndi Lauper,1986,{},Cyndi Lauper,True Colors,227600.0,False,0.397,0.207,0.0331,0.701,3.07e-05,0.268,171.282
+Never Gonna Give You Up,pop,Rick Astley,1987,{},Rick Astley,Whenever You Need Somebody,213573.0,False,0.721,0.939,0.0376,0.115,3.79e-05,0.914,113.309
+One,rock,Metallica,1988,{},Metallica,...And Justice For All,447440.0,False,0.437,0.695,0.0617,0.00111,0.0857,0.413,102.178
+Fast Car,rb,Tracy Chapman,1988,{},Tracy Chapman,Tracy Chapman,296800.0,False,0.711,0.292,0.037,0.313,0.0,0.194,103.951
+Every Rose Has Its Thorn,rock,Poison,1988,{},Poison,Open Up And Say . . . Ahh!,260224.0,False,0.459,0.704,0.0356,0.233,1.66e-06,0.342,140.367
+Thunderstruck,rock,AC/DC,1990,{},AC/DC,The Razors Edge,292880.0,False,0.502,0.89,0.0364,0.000147,0.0117,0.259,133.52
+Wind of Change,rock,Scorpions,1990,{},Scorpions,Comeblack,308866.0,False,0.491,0.613,0.0266,0.00511,0.0,0.175,75.907
+Can I Kick It?,rap,A Tribe Called Quest,1990,{},A Tribe Called Quest,People's Instinctive Travels and the Paths of Rhythm (25th Anniversary Edition),251573.0,False,0.848,0.666,0.274,0.173,0.000699,0.744,96.662
+Smells Like Teen Spirit,rock,Nirvana,1991,{},Nirvana,Nevermind (Remastered),301920.0,False,0.502,0.912,0.0564,2.55e-05,0.000173,0.72,116.761
+Enter Sandman,rock,Metallica,1991,{},Metallica,Metallica,331266.0,False,0.577,0.828,0.0298,0.00213,0.0114,0.604,123.257
+Under the Bridge,rock,Red Hot Chili Peppers,1991,{},Red Hot Chili Peppers,Blood Sugar Sex Magik (Deluxe Edition),264306.0,False,0.559,0.345,0.0459,0.0576,0.000105,0.458,84.581
+Black or White,pop,Michael Jackson,1991,{L.T.B.},Michael Jackson,Dangerous,254933.0,False,0.518,0.901,0.093,0.174,0.0314,0.873,115.026
+Losing My Religion,rock,R.E.M.,1991,{},R.E.M.,Out Of Time (25th Anniversary Edition),268426.0,False,0.666,0.855,0.0295,0.179,1.2e-06,0.803,125.639
+November Rain,rock,Guns N' Roses,1991,"{""Guns N\\' Roses""}",Guns N' Roses,Use Your Illusion I,536066.0,False,0.294,0.641,0.0291,0.0163,0.22,0.226,79.759
+Black,rock,Pearl Jam,1991,{},Pearl Jam,Ten,342653.0,False,0.36,0.684,0.0308,0.323,0.0,0.2,77.15
+Check the Rhime,rap,A Tribe Called Quest,1991,{},A Tribe Called Quest,The Low End Theory,216693.0,False,0.881,0.361,0.237,0.0502,0.00458,0.799,96.43
+Creep,rock,Radiohead,1992,{},Radiohead,Pablo Honey,238640.0,True,0.515,0.43,0.0372,0.0097,0.000133,0.104,91.844
+Everybody Hurts,rock,R.E.M.,1993,{},R.E.M.,Automatic For The People,320266.0,False,0.467,0.324,0.0255,0.615,0.0248,0.166,94.301
+Heart-Shaped Box,rock,Nirvana,1993,{},Nirvana,In Utero - 20th Anniversary - Deluxe Edition,281160.0,False,0.256,0.641,0.0552,0.199,0.0329,0.382,203.006
+Mr. Vain,pop,Culture Beat,1993,{},Culture Beat,Serenity,336840.0,False,0.676,0.996,0.0397,0.0478,0.262,0.4,132.871
+Electric Relaxation,rap,A Tribe Called Quest,1993,{},A Tribe Called Quest,The Anthology,226133.0,False,0.866,0.534,0.229,0.184,0.266,0.841,98.243
+Zombie,rock,The Cranberries,1994,{},The Cranberries,No Need To Argue (The Complete Sessions 1994-1995),306440.0,False,0.309,0.649,0.035,0.0158,0.00591,0.312,166.915
+Black Hole Sun,rock,Soundgarden,1994,{},Soundgarden,Superunknown (Deluxe Edition),318586.0,False,0.35,0.828,0.041,0.000217,0.000161,0.147,105.435
+Big Poppa,rap,The Notorious B.I.G.,1995,{},The Notorious B.I.G.,Slow Flow: Hip Hop & R&B,249866.0,True,0.765,0.671,0.278,0.344,0.0,0.798,84.5
+N.Y. State of Mind,rap,Nas,1994,{},Nas,Illmatic,293973.0,True,0.665,0.91,0.223,0.0394,0.0,0.887,84.099
+Basket Case,rock,Green Day,1994,{},Green Day,Dookie,181533.0,False,0.442,0.943,0.0602,0.00293,8.71e-06,0.781,85.064
+Dear Mama,rap,2Pac,1995,{},2Pac,Me Against The World,280000.0,True,0.773,0.54,0.103,0.371,0.0,0.322,84.115
+You Are Not Alone,pop,Michael Jackson,1995,{},Michael Jackson,"HIStory - PAST, PRESENT AND FUTURE - BOOK I",345600.0,False,0.651,0.402,0.028,0.639,7.73e-05,0.258,119.873
+Boombastic,pop,Shaggy,1995,{},Shaggy,Boombastic,249933.0,False,0.867,0.538,0.361,0.242,1.75e-05,0.781,158.328
+This Is How We Do It,rb,Montell Jordan,1995,{},Montell Jordan,Best Of Montell Jordan,237546.0,False,0.791,0.702,0.0623,0.0174,0.0,0.789,103.646
+Return of the Mack,rb,Mark Morrison,1996,{},Mark Morrison,Return of the Mack,213093.0,False,0.715,0.833,0.108,0.00631,0.0,0.612,95.487
+Lovefool,rock,The Cardigans,1996,{},The Cardigans,First Band On The Moon (Remastered),193953.0,False,0.704,0.636,0.0252,0.0344,0.0,0.89,111.845
+Firestarter,rock,The Prodigy,1996,{},The Prodigy,The Fat of the Land,279800.0,False,0.545,0.948,0.0779,0.00335,0.364,0.355,141.507
+Pony,rb,Ginuwine,1996,{},Ginuwine,R&B: From Doo-Wop To Hip-Hop,251733.0,True,0.749,0.605,0.086,0.00186,0.0381,0.966,142.024
+Everlong,rock,Foo Fighters,1997,{},Foo Fighters,The Colour And The Shape,250546.0,False,0.413,0.881,0.0367,5.99e-05,0.000308,0.364,158.066
+Bitter Sweet Symphony,rock,The Verve,1997,{},The Verve,Urban Hymns (Remastered 2016),357266.0,False,0.356,0.917,0.0479,0.0335,0.0,0.518,171.176
+Tubthumping,rock,Chumbawamba,1997,{},Chumbawamba,Tubthumper,278778.0,False,0.348,0.88,0.0978,0.128,0.0,0.606,101.185
+Scar Tissue,rock,Red Hot Chili Peppers,1999,{},Red Hot Chili Peppers,Californication (Deluxe Edition),215906.0,False,0.595,0.717,0.0295,0.0779,0.00274,0.547,88.969
+I Want It That Way,pop,Backstreet Boys,1999,{},Backstreet Boys,Millennium,213306.0,False,0.689,0.694,0.027,0.257,0.0,0.482,99.039
+All Star,rock,Smash Mouth,1999,{},Smash Mouth,Astro Lounge,200373.0,False,0.731,0.867,0.032,0.0395,0.0,0.776,104.019
+In the End,rock,Linkin Park,2001,{},Linkin Park,Hybrid Theory (Bonus Edition),216880.0,False,0.556,0.864,0.0584,0.00958,0.0,0.4,105.143
+The Real Slim Shady,rap,Eminem,2000,{},Eminem,The Marshall Mathers LP,284200.0,True,0.949,0.661,0.0572,0.0302,0.0,0.76,104.504
+Clint Eastwood,rock,Gorillaz,2001,"{""Del The Funky Homosapien""}",Gorillaz,Gorillaz,340920.0,True,0.663,0.694,0.171,0.0253,0.0,0.525,167.953
+How You Remind Me,rock,Nickelback,2001,{},Nickelback,Silver Side Up,223840.0,False,0.446,0.764,0.033,0.00135,0.0,0.543,172.094
+Without Me,rap,Eminem,2002,{},Eminem,The Eminem Show,290320.0,True,0.908,0.669,0.0738,0.00286,0.0,0.662,112.238
+A Thousand Miles,rock,Vanessa Carlton,2002,{},Vanessa Carlton,Be Not Nobody,237493.0,False,0.56,0.825,0.0379,0.323,0.0,0.268,94.931
+Numb,rock,Linkin Park,2003,{},Linkin Park,Meteora,185586.0,False,0.496,0.863,0.0381,0.0046,0.0,0.243,110.018
+Mr. Brightside,rock,The Killers,2003,{},The Killers,Hot Fuss,222973.0,False,0.352,0.911,0.0747,0.00121,0.0,0.236,148.033
+American Idiot,rock,Green Day,2004,{},Green Day,American Idiot,176346.0,True,0.38,0.988,0.0639,2.64e-05,7.86e-05,0.769,186.113
+Duality,rock,Slipknot,2004,{},Slipknot,Vol. 3: The Subliminal Verses,252613.0,False,0.354,0.982,0.168,0.000237,0.000294,0.194,143.772
+Somebody Told Me,rock,The Killers,2004,{},The Killers,Hot Fuss,197200.0,False,0.497,0.97,0.0836,9.04e-05,0.000674,0.689,138.081
+Feel Good Inc.,rap,Gorillaz,2005,"{""De La Soul""}",Gorillaz,Demon Days,222640.0,False,0.818,0.705,0.177,0.00836,0.00233,0.772,138.559
+Love,rb,Keyshia Cole,2005,{},Keyshia Cole,The Way It Is,255333.0,False,0.688,0.519,0.0283,0.064,0.0,0.318,116.714
+Temperature,rap,Sean Paul,2006,{},Sean Paul,The Trinity,218573.0,False,0.951,0.6,0.0685,0.106,0.0,0.822,125.04
+Welcome to the Black Parade,rock,My Chemical Romance,2006,{},My Chemical Romance,The Black Parade,311106.0,False,0.217,0.905,0.0752,0.000289,0.00011,0.236,96.95
+Crazy,pop,Gnarls Barkley,2006,{},Gnarls Barkley,St. Elsewhere,177466.0,False,0.855,0.587,0.0336,0.0505,0.00714,0.64,111.97
+Rehab,rb,Amy Winehouse,2006,{},Amy Winehouse,Back To Black (Deluxe Edition),214946.0,False,0.407,0.558,0.0552,0.0541,1.51e-06,0.777,71.815
+Paper Planes,rap,M.I.A.,2008,{},M.I.A.,Kala,205200.0,False,0.447,0.848,0.222,0.033,7.46e-05,0.485,172.253
+Psychosocial,rock,Slipknot,2008,{},Slipknot,All Hope Is Gone (10th Anniversary),284120.0,False,0.568,0.981,0.0887,0.00269,0.00275,0.307,135.146
+Fireflies,pop,Owl City,2009,{},Owl City,Ocean Eyes,228346.0,False,0.512,0.662,0.0439,0.0275,0.0,0.472,180.114
+21 Guns,rock,Green Day,2009,{},Green Day,21st Century Breakdown,322040.0,False,0.26,0.719,0.0364,0.048,0.0,0.419,159.072
+Need You Now,country,Lady A,2009,{},Lady A,Need You Now,236440.0,False,0.581,0.717,0.0318,0.0298,0.000186,0.316,107.884
+Rolling in the Deep,rb,Adele,2010,{},Adele,21,228093.0,True,0.73,0.769,0.0298,0.138,0.0,0.507,104.948
+Just the Way You Are,pop,Bruno Mars,2010,{},Bruno Mars,Doo-Wops & Hooligans,220734.0,False,0.635,0.841,0.0422,0.0134,0.0,0.424,109.021
+Someone Like You,pop,Adele,2011,{},Adele,21,285240.0,False,0.556,0.319,0.0281,0.893,0.0,0.294,135.187
+Midnight City,pop,M83,2011,{},M83,"Hurry up, We're Dreaming",243960.0,False,0.507,0.729,0.0393,0.0182,1.4e-06,0.272,105.013
+What Makes You Beautiful,pop,One Direction,2011,{},One Direction,Up All Night,199986.0,False,0.726,0.787,0.0737,0.009,0.0,0.888,124.99
+A Thousand Years,pop,Christina Perri,2011,{},Christina Perri,A Thousand Years,285120.0,False,0.421,0.407,0.0267,0.309,0.000961,0.161,139.028
+Skyfall,pop,Adele,2012,{},Adele,Skyfall,286480.0,False,0.346,0.552,0.0282,0.417,0.0,0.0789,75.881
+Thinkin Bout You,rb,Frank Ocean,2012,{},Frank Ocean,channel ORANGE,200746.0,False,0.721,0.339,0.0532,0.409,0.00153,0.2,129.83
+Pyramids,rb,Frank Ocean,2012,{},Frank Ocean,channel ORANGE,592920.0,True,0.4,0.65,0.0466,0.0118,7.62e-05,0.15,107.989
+Do I Wanna Know?,rock,Arctic Monkeys,2013,{},Arctic Monkeys,AM,272394.0,False,0.548,0.532,0.0323,0.186,0.000263,0.405,85.03
+Wake Me Up,pop,Avicii,2013,"{""Aloe Blacc""}",Avicii,True,247426.0,False,0.532,0.783,0.0523,0.0038,0.0012,0.643,124.08
+Rap God,rap,Eminem,2013,{},Eminem,The Marshall Mathers LP2 (Deluxe),363521.0,True,0.708,0.843,0.314,0.397,0.0,0.625,148.14
+Counting Stars,pop,OneRepublic,2013,{},OneRepublic,Native,257266.0,False,0.664,0.705,0.0382,0.0654,0.0,0.477,122.016
+No Role Modelz,rap,J. Cole,2014,{},J. Cole,2014 Forest Hills Drive,292799.0,True,0.69,0.521,0.339,0.324,0.0,0.494,100.028
+Trap Queen,rap,Fetty Wap,2014,{},Fetty Wap,Fetty Wap (Deluxe),222093.0,True,0.746,0.873,0.128,0.0244,0.0,0.817,148.075
+Chandelier,pop,Sia,2014,{},Sia,1000 Forms Of Fear,216120.0,False,0.399,0.787,0.0499,0.0197,6.07e-05,0.572,117.089
+The Hills,rb,The Weeknd,2015,{},The Weeknd,Beauty Behind The Madness,242253.0,True,0.585,0.564,0.0515,0.0671,0.0,0.137,113.003
+Nights,rb,Frank Ocean,2016,{},Frank Ocean,Blonde,307151.0,True,0.457,0.551,0.167,0.427,1.15e-06,0.428,89.87
+HUMBLE.,rap,Kendrick Lamar,2017,{},Kendrick Lamar,DAMN.,177000.0,True,0.908,0.621,0.102,0.000282,5.39e-05,0.421,150.011
+Shape of You,pop,Ed Sheeran,2017,{},Ed Sheeran,÷ (Deluxe),233712.0,False,0.825,0.652,0.0802,0.581,0.0,0.931,95.977
+Save That Shit,rap,Lil Peep,2017,{},Lil Peep,"Come Over When You're Sober, Pt. 1",231546.0,True,0.534,0.583,0.0288,0.0262,0.0,0.145,106.0
+Little Dark Age,pop,MGMT,2017,{},MGMT,Little Dark Age,299960.0,False,0.705,0.712,0.0385,0.0102,0.000855,0.62,97.512
+Blinding Lights,pop,The Weeknd,2019,{},The Weeknd,After Hours,200040.0,False,0.514,0.73,0.0598,0.00146,9.54e-05,0.334,171.005
+Without Me,pop,Halsey,2018,{},Halsey,Without Me,201660.0,True,0.752,0.488,0.0705,0.297,9.11e-06,0.533,136.041
+Save Your Tears,pop,The Weeknd,2020,{},The Weeknd,After Hours,215626.0,True,0.68,0.826,0.0309,0.0212,1.24e-05,0.644,118.051
+Levitating,pop,Dua Lipa,2020,{},Dua Lipa,Future Nostalgia,203807.0,False,0.695,0.884,0.0753,0.0561,0.0,0.914,103.014
+Heat Waves,pop,Glass Animals,2020,{},Glass Animals,Heat Waves,238805.0,False,0.761,0.525,0.0944,0.44,6.7e-06,0.531,80.87
+Dynamite,pop,BTS,2020,{},BTS,BE,199053.0,False,0.746,0.765,0.0993,0.0112,0.0,0.737,114.044
+Happier Than Ever,pop,Billie Eilish,2021,{},Billie Eilish,Happier Than Ever,298899.0,True,0.332,0.225,0.0348,0.767,0.00349,0.297,81.055
+As It Was,pop,Harry Styles,2022,{},Harry Styles,As It Was,167303.0,False,0.52,0.731,0.0557,0.342,0.00101,0.662,173.93
