@@ -1,6 +1,20 @@
 import pandas as pd
 
 def classer_musique(df, reponses, min_score):
+    """
+    Fonction qui permet de calculer un score de correspondance et trie les 
+    chansons du plus élevé au plus bas.
+
+    Paramètres :
+        df : Le DataFrame contenant les morceaux à évaluer.
+        reponses : Dictionnaire des critères à appliquer aux morceaux.
+        min_score : Le score minimal à inclure dans le résultat. 
+
+    Renvoie : 
+        df_copie : La copie du DataFrame à laquelle on a ajouté une colonne 
+        "score" et triée par score décroissant.
+        log_classe : Liste de dicts enregistrant les questions ignorées et le
+    """
     df_copie = df.copy()
     log_classe = []
     df_copie["score"] = 0

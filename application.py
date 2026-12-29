@@ -1,6 +1,7 @@
+"""Application Streamlit de recommandation musicale."""
+
 import pandas as pd
 import streamlit as st
-from scoring import filtrer_musique
 from scoring import classer_musique
 from questions import questions
 
@@ -57,8 +58,7 @@ for i, q in enumerate(questions):
     
     reponses[q_id] = reponse
 
-resultat, log = filtrer_musique(df, reponses, 5)
-resultat, log = classer_musique(resultat, reponses, 3)
+resultat, log = classer_musique(df, reponses, 3)
 
 st.write(f"<p class='text'>Voici les chansons correspondent le mieux à tes goûts</p>", unsafe_allow_html=True)
-st.dataframe(resultat.head(10)[["title", "artist", "year", "score"]])
+st.dataframe(resultat.head(10)[["title", "artist", "year", "score"]], hide_index=True)

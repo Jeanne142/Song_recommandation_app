@@ -1,3 +1,7 @@
+from typing import Dict, List, Any
+
+"""Configuration des questions posées pour filtrer les chansons du df."""
+
 questions: List[Dict[str, Any]]  = [
     {
         "colonne" : "year",

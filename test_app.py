@@ -1,8 +1,8 @@
-from scoring import filtrer_musique
 from scoring import classer_musique
 import pandas as pd
 
 def test_filtre():
+    """Vérifie que le score augmente pour les chanson est classées non explicite."""
     df = pd.read_csv("df_merged.csv")
     reponses = {
         "explicit": {
@@ -11,28 +11,28 @@ def test_filtre():
             "valeur": False,
         }
     }
-    df_copie, log = filtrer_musique(df, reponses, 3)
-    assert len(df_copie) == 117
-
-def test_valeur():
-    df = pd.read_csv("df_merged.csv")
-    reponses = {"q1": {"colonne": "tag", "valeur": "rock"}}
-    df_copie, log = filtrer_musique(df, reponses, 3)
-    assert(df_copie["tag"] == "rock").all()
+    df_copie, log = classer_musique(df, reponses, 3)
+    assert "score" in df_copie.columns
+    non_explicit = df_copie["explicit"] == False
+    assert (df_copie.loc[non_explicit, "score"]>= 1).sum() == 117
 
 def test_intervalle():
+    """Vérifie que le score augmente pour les chansons dont l'énergie est entre 0.4 et 0.8."""
     df = pd.read_csv("df_merged.csv")
     reponses = {"q1": {"colonne": "energy", "min": 0.4, "max": 0.8}}
-    df_copie, log = filtrer_musique(df, reponses, 3)
-    assert all(0.4 <= e <= 0.8 for e in df_copie["energy"])
+    df_copie, log = classer_musique(df, reponses, 3)
+    energy = (df_copie["energy"] >= reponses["q1"]["min"]) & (df_copie["energy"] <= reponses["q1"]["max"])
+    assert (df_copie.loc[energy, "score"]>= 1).sum() == 79
 
 def test_none():
+    """Vérifie que toutes les lignes sont conservées et que le log est vide quand il n'y a pas de réponse."""
     df = pd.read_csv("df_merged.csv")
-    df_copie, log = filtrer_musique(df, {}, 3)
+    df_copie, log = classer_musique(df, {}, 3)
     assert len(df_copie) == len(df)
     assert log == []
 
 def test_scoring():
+    """Vérifie que le score de la chanson à l'index 39 vaut bien 6 sur 11 critères."""
     df = pd.read_csv("df_merged.csv")
     ligne = df.loc[[39]]
     reponses = {
