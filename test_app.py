@@ -51,3 +51,20 @@ def test_scoring():
     df_copie, log = classer_musique(ligne, reponses, 3)
     assert "score" in df_copie.columns
     assert df_copie["score"].iloc[0] == 6
+
+def test_df_vide_et_colonne_score_existante():
+    """Vérifie que la fonction ne plante pas sur un DataFrame vide avec colonne score existante. Il vérifie également que le log est formé correctement."""
+    df = pd.DataFrame({"energy": pd.Series([], dtype="float64"), "score": pd.Series([], dtype="int64")})
+    df_copie, log = classer_musique(df, {"q1": {"colonne": "energy", "min": 0.2, "max": 0.8}}, min_score=1)
+    assert len(df_copie) == 0
+    assert log == [{"question": "q1", "matches": 0}]
+
+def test_fichier_manquant():
+    """Vérifie que l'absence de fichier est considérée sans faire échouer le test."""
+    df = "introuvable.csv"
+    try:
+        pd.read_csv(df)
+    except FileNotFoundError:
+        assert True
+    else:
+        pytest.fail("FileNotFoundError n'a pas été levée")
