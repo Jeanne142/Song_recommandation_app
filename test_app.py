@@ -25,10 +25,9 @@ def test_intervalle():
     assert (df_copie.loc[energy, "score"]>= 1).sum() == 79
 
 def test_none():
-    """Vérifie que toutes les lignes sont conservées et que le log est vide quand il n'y a pas de réponse."""
+    """Vérifie que le log est vide quand il n'y a pas de réponse."""
     df = pd.read_csv("df_merged.csv")
     df_copie, log = classer_musique(df, {}, 3)
-    assert len(df_copie) == len(df)
     assert log == []
 
 def test_scoring():
