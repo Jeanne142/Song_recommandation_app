@@ -53,8 +53,8 @@ if "demarre" not in st.session_state:
 
 if not st.session_state["demarre"]:
     st.markdown("<p class='title'> Recommandation musicale</p>", unsafe_allow_html=True)
-    st.markdown("<p class='text'>Grâce à quelques questions je vais vous recommander une musique qui correspond à vos goûts parmis une sélection musicale diverse.</p>", unsafe_allow_html=True)
-    st.markdown("<p class='text'>Celle-ci provient du jeu en ligne Save One Gong qui, dans sa catégorie \"music\" répertorie 56 ans de classiques.</p>", unsafe_allow_html=True)
+    st.markdown("<p class='text'>Grâce à quelques questions, je vais vous recommander une musique qui correspond à vos goûts parmi une sélection de titres variée.</p>", unsafe_allow_html=True)
+    st.markdown("<p class='text'>Celle-ci provient du jeu en ligne Save One Song qui, dans sa catégorie \"music\", répertorie 56 ans de classiques.</p>", unsafe_allow_html=True)
     st.image("Images/save_one.png")
     st.markdown('<p class="légende">interface du site <a href="https://saveonegame.com/music" target="_blank">https://saveonegame.com/music</a></p>',unsafe_allow_html=True,)
 
