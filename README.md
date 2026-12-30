@@ -1,5 +1,5 @@
 # Application Streamlit : Recommandations musicales
-Une application Streamlit qui permet à partir d’un quiz de 11 questions de recommander des morceaux sur un jeu de données de 139 titres qui proviennent du site : https://saveonegame.com/music.
+Une application Streamlit qui permet, à partir d’un quiz de 11 questions, de recommander des morceaux de musique dans un jeu de données de 139 titres qui proviennent du site : https://saveonegame.com/music.
 
 ## Installation
 ```bash
@@ -24,7 +24,7 @@ L’interface interactive permettant de répondre au quiz.
 ```bash
 pytest -v
 ```
-Tests permettant de vérifier que le classement des morceaux à partir de critères extraits des réponses est correct. Tests couvrant le cas d'une réponse vide, l'incrémentation du score pour les valeurs simples et les intervalles, ainsi que la précision globale de la fonction. 
+Tests permettant de vérifier que le classement des morceaux à partir de critères extraits des réponses est correct. Tests couvrant le cas d'une réponse vide, l'incrémentation du score pour les valeurs simples et les intervalles, la précision globale de la fonction, un DataFrame vide ainsi qu'une absence de fichier. 
 
 ## Génération de la documentation 
 Faite automatiquement en utilisant pdoc. 
